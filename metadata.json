@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. Voice AI Assistant",
+  "description": "An advanced futuristic voice-activated AI assistant with JARVIS HUD interface and accurate speech responses.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
